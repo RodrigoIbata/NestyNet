@@ -290,7 +290,7 @@ class PhysDataset(dataset.Dataset):
         
     def __getitem__(self,idx):
         """
-        This function returns the the input to the network, and ground truth for a particular index. 
+        This function returns the input to the network, and ground truth for a particular index.
         """
         
         x     = self.x_arr[idx,:]
