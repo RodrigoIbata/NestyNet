@@ -384,4 +384,6 @@ for n in (1, 3, 8):                             # any depths you like
     rhs  = (v  * JTw).sum()
     rel  = (lhs - rhs).abs() / (lhs.abs() + rhs.abs() + 1e-20)
 
+    assert rel < 1e-6
+
     print(f"N_steps={n:2d}  adjoint-symmetry  rel-err = {rel:.2e}")
