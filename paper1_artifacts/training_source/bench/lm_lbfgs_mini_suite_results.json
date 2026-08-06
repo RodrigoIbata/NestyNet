@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "n_inits": 12,
+    "max_steps": 250,
+    "seed": 0,
+    "dtype": "float64",
+    "device": "cpu",
+    "batch_size": 1,
+    "brown_n": 8,
+    "config_mode": "optimizer_defaults",
+    "lm_only_overrides": {
+      "lbfgs_escape_enable": false,
+      "lbfgs_warm_enable": false
+    }
+  },
+  "problems": [
+    {
+      "name": "Rosenbrock (2D residual form)",
+      "short_name": "Rosenbrock",
+      "tol_f_sq": 1e-08,
+      "lm": {
+        "n_runs": 12.0,
+        "success_rate_pct": 91.66666666666666,
+        "median_iters_success": 133.0,
+        "median_iters_all": 150.0,
+        "median_rejects": 55.0,
+        "median_reject_rate_pct": 36.58443862465152,
+        "median_loss": 4.476159291367874e-09,
+        "median_time_ms": 453.0342080106493
+      },
+      "hybrid": {
+        "n_runs": 12.0,
+        "success_rate_pct": 100.0,
+        "median_iters_success": 91.0,
+        "median_iters_all": 91.0,
+        "median_rejects": 28.5,
+        "median_reject_rate_pct": 31.221857125471587,
+        "median_loss": 2.766876504569089e-09,
+        "median_time_ms": 277.75068749906495,
+        "lbfgs_fired_rate_pct": 91.66666666666667,
+        "lbfgs_fired_runs": 11,
+        "lbfgs_accept_total": 31,
+        "lbfgs_escape_attempt_total": 0
+      },
+      "comparison": {
+        "rejects_avoided_positive_total": 286,
+        "rejects_avoided_net": 255,
+        "rejects_avoided_runs": 9,
+        "rejects_avoided_median_delta": 26.5
+      }
+    },
+    {
+      "name": "Powell singular (4D)",
+      "short_name": "Powell",
+      "tol_f_sq": 1e-06,
+      "lm": {
+        "n_runs": 12.0,
+        "success_rate_pct": 0.0,
+        "median_iters_success": null,
+        "median_iters_all": 35.0,
+        "median_rejects": 34.0,
+        "median_reject_rate_pct": 97.14285714285714,
+        "median_loss": 3.914119940167857e+25,
+        "median_time_ms": 154.32983404025435
+      },
+      "hybrid": {
+        "n_runs": 12.0,
+        "success_rate_pct": 33.33333333333333,
+        "median_iters_success": 46.0,
+        "median_iters_all": 250.0,
+        "median_rejects": 100.0,
+        "median_reject_rate_pct": 45.2,
+        "median_loss": 1.1587067085240653e-05,
+        "median_time_ms": 1086.1063124903012,
+        "lbfgs_fired_rate_pct": 100.0,
+        "lbfgs_fired_runs": 12,
+        "lbfgs_accept_total": 220,
+        "lbfgs_escape_attempt_total": 84
+      },
+      "comparison": {
+        "rejects_avoided_positive_total": 10,
+        "rejects_avoided_net": -587,
+        "rejects_avoided_runs": 1,
+        "rejects_avoided_median_delta": -66.0
+      }
+    },
+    {
+      "name": "Brown almost-linear (8D)",
+      "short_name": "Brown",
+      "tol_f_sq": 1e-15,
+      "lm": {
+        "n_runs": 12.0,
+        "success_rate_pct": 50.0,
+        "median_iters_success": 209.5,
+        "median_iters_all": 218.0,
+        "median_rejects": 85.5,
+        "median_reject_rate_pct": 39.234703196347034,
+        "median_loss": 1.0004692032873573e-15,
+        "median_time_ms": 708.4312914812472
+      },
+      "hybrid": {
+        "n_runs": 12.0,
+        "success_rate_pct": 75.0,
+        "median_iters_success": 212.0,
+        "median_iters_all": 209.0,
+        "median_rejects": 55.5,
+        "median_reject_rate_pct": 26.627522861861983,
+        "median_loss": 8.635127432025542e-16,
+        "median_time_ms": 695.0476665224414,
+        "lbfgs_fired_rate_pct": 100.0,
+        "lbfgs_fired_runs": 12,
+        "lbfgs_accept_total": 538,
+        "lbfgs_escape_attempt_total": 0
+      },
+      "comparison": {
+        "rejects_avoided_positive_total": 336,
+        "rejects_avoided_net": 336,
+        "rejects_avoided_runs": 12,
+        "rejects_avoided_median_delta": 30.5
+      }
+    },
+    {
+      "name": "Helical valley (3D)",
+      "short_name": "Helical",
+      "tol_f_sq": 1e-08,
+      "lm": {
+        "n_runs": 12.0,
+        "success_rate_pct": 25.0,
+        "median_iters_success": 171.0,
+        "median_iters_all": 250.0,
+        "median_rejects": 98.0,
+        "median_reject_rate_pct": 39.2,
+        "median_loss": 9.538981080057916e-07,
+        "median_time_ms": 955.9361869760323
+      },
+      "hybrid": {
+        "n_runs": 12.0,
+        "success_rate_pct": 83.33333333333334,
+        "median_iters_success": 172.0,
+        "median_iters_all": 179.0,
+        "median_rejects": 60.5,
+        "median_reject_rate_pct": 34.37796771130104,
+        "median_loss": 9.330385163562114e-09,
+        "median_time_ms": 695.0499789963942,
+        "lbfgs_fired_rate_pct": 100.0,
+        "lbfgs_fired_runs": 12,
+        "lbfgs_accept_total": 152,
+        "lbfgs_escape_attempt_total": 0
+      },
+      "comparison": {
+        "rejects_avoided_positive_total": 316,
+        "rejects_avoided_net": 316,
+        "rejects_avoided_runs": 12,
+        "rejects_avoided_median_delta": 23.5
+      }
+    }
+  ],
+  "aggregate": {
+    "lm": {
+      "n_runs": 48.0,
+      "success_rate_pct": 41.66666666666667,
+      "median_iters_success": 170.0,
+      "median_iters_all": 180.5,
+      "median_rejects": 67.0,
+      "median_reject_rate_pct": 39.2,
+      "median_loss": 9.077190866699353e-09,
+      "median_time_ms": 615.4999795253389
+    },
+    "hybrid": {
+      "n_runs": 48.0,
+      "success_rate_pct": 72.91666666666666,
+      "median_iters_success": 146.0,
+      "median_iters_all": 184.0,
+      "median_rejects": 55.0,
+      "median_reject_rate_pct": 33.79998127165465,
+      "median_loss": 5.226042248322075e-09,
+      "median_time_ms": 676.0086874710396,
+      "lbfgs_fired_runs": 47,
+      "lbfgs_fired_rate_pct": 97.91666666666667
+    },
+    "comparison": {
+      "rejects_avoided_positive_total": 948,
+      "rejects_avoided_net": 320
+    }
+  }
+}

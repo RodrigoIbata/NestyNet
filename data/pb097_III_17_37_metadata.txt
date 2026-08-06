@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb097
+description: AIF equation 097
+variables: x0, x1, x2
+
+formula_sympy:
+x0*(x1*cos(x2) + 1)

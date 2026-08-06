@@ -1,0 +1,50 @@
+
+name: tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-paper1.txt
+          python -m pip install -e . --no-deps
+      - name: Run tests
+        run: ./scripts/run_local_pytest.sh -q
+      - name: Run quick benchmark (fit_simple) for CI gate
+        if: ${{ hashFiles('data/pb088_III_8_54_data.csv') != '' }}
+        run: |
+          mkdir -p results
+          ./scripts/run_lm_benchmark.sh fit_simple --quick --large-segments 40 --large-steps 1 --json-out results/phase6_fit_simple_ci.json
+      - name: Enforce benchmark acceptance gates
+        if: ${{ hashFiles('results/phase6_fit_simple_ci.json') != '' }}
+        run: |
+          python ./scripts/check_benchmark_gates.py \
+            --label fit_simple_ci \
+            --json results/phase6_fit_simple_ci.json \
+            --config scripts/benchmark_gate_fit_simple_ci.json
+      - name: Run quick benchmark (fit_ras) for tracking gate
+        if: ${{ hashFiles('data/pb088_III_8_54_data.csv') != '' }}
+        continue-on-error: true
+        run: |
+          mkdir -p results
+          ./scripts/run_lm_benchmark.sh fit_ras --quick --large-segments 40 --large-steps 1 --json-out results/phase6_fit_ras_ci.json
+      - name: Evaluate fit_ras tracking gate (non-blocking)
+        if: ${{ always() && hashFiles('results/phase6_fit_ras_ci.json') != '' }}
+        continue-on-error: true
+        run: |
+          python ./scripts/check_benchmark_gates.py \
+            --label fit_ras_track \
+            --json results/phase6_fit_ras_ci.json \
+            --config scripts/benchmark_gate_fit_ras_track.json

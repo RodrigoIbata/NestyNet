@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb094
+description: AIF equation 094
+variables: x0, x1, x2
+
+formula_sympy:
+2*x0*(1 - cos(x1*x2))

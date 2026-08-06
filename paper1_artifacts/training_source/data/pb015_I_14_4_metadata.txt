@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb015
+description: AIF equation 015
+variables: x0, x1
+
+formula_sympy:
+1*x0*x1**2/2

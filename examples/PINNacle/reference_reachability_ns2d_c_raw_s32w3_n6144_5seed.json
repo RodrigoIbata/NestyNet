@@ -1,0 +1,79 @@
+{
+  "all_pass": true,
+  "boundary_points": 0,
+  "case_name": "NS2d-C",
+  "checkpoint_every": 50,
+  "coordinate_map": "raw",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "reference_reachability_ns2d_c_raw_s32w3_n6144_seed123.json": "7b3f6276646acd15",
+    "reference_reachability_ns2d_c_raw_s32w3_n6144_seed2025.json": "71f747749568fe6b",
+    "reference_reachability_ns2d_c_raw_s32w3_n6144_seed314.json": "3bbeb9f51e07f8de",
+    "reference_reachability_ns2d_c_raw_s32w3_n6144_seed42.json": "cd31afb9f5e1c0bd",
+    "reference_reachability_ns2d_c_raw_s32w3_n6144_seed7.json": "1787cfb75c464b5f"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "value_channel_0_l2re": {
+      "mean": 0.005843639485330644,
+      "range": [
+        0.0041844136459873674,
+        0.00929455685168052
+      ],
+      "sample_std": 0.0020199121031644453
+    },
+    "value_channel_1_l2re": {
+      "mean": 0.006648922581418212,
+      "range": [
+        0.003977829020242608,
+        0.007844121285841603
+      ],
+      "sample_std": 0.0015489770515037119
+    },
+    "value_channel_2_l2re": {
+      "mean": 0.02147938251712247,
+      "range": [
+        0.015738855783899212,
+        0.03115678180001107
+      ],
+      "sample_std": 0.006440239560127201
+    },
+    "value_l2re": {
+      "mean": 0.008950398563431767,
+      "range": [
+        0.006468244200666205,
+        0.011199798248761052
+      ],
+      "sample_std": 0.0019419386666785462
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 2,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 3,
+  "parameter_count": 1152,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.2486221823175491,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 3,
+  "segments": 32,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.036,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (LAAF)",
+  "test_points": 1021,
+  "train_points": 6144,
+  "validation_points": 1020,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

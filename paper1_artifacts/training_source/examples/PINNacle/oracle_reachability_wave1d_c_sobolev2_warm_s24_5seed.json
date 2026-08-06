@@ -1,0 +1,74 @@
+{
+  "all_pass": true,
+  "boundary_points": 1024,
+  "case_name": "Wave1d-C",
+  "checkpoint_every": 20,
+  "experiment": "analytic-oracle supervised reachability seed aggregate",
+  "initialization": "checkpoint warm start",
+  "input_hashes": {
+    "oracle_reachability_wave1d_c_sobolev2_warm_s24_seed123.json": "2f11459dad93843b",
+    "oracle_reachability_wave1d_c_sobolev2_warm_s24_seed2718.json": "d1c497ac06290a1e",
+    "oracle_reachability_wave1d_c_sobolev2_warm_s24_seed314.json": "03597e0f6f9fd782",
+    "oracle_reachability_wave1d_c_sobolev2_warm_s24_seed42.json": "ba1b461356a8ffdd",
+    "oracle_reachability_wave1d_c_sobolev2_warm_s24_seed7.json": "dae73c7a49b6b00e"
+  },
+  "lm_epochs": 200,
+  "metrics": {
+    "gradient_l2re": {
+      "mean": 0.0033511623303781437,
+      "range": [
+        0.0026622294534282666,
+        0.004910087503291187
+      ],
+      "sample_std": 0.0008998684651256177
+    },
+    "hessian_diagonal_l2re": {
+      "mean": 0.009796760770870959,
+      "range": [
+        0.007921271249368958,
+        0.0127198679031318
+      ],
+      "sample_std": 0.002182989204454563
+    },
+    "pde_normalized_rms": {
+      "mean": 0.39885227256575173,
+      "range": [
+        0.16573654462716295,
+        0.7234764177615368
+      ],
+      "sample_std": 0.22637356372419104
+    },
+    "value_l2re": {
+      "mean": 0.0015098768098048502,
+      "range": [
+        0.0003158490744030725,
+        0.003142974114875547
+      ],
+      "sample_std": 0.001043502011769334
+    }
+  },
+  "mode": "sobolev2",
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "parameter_count": 192,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.02305155434816565,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2718
+  ],
+  "segment_width": 2,
+  "segments": 24,
+  "selection_metric": "mean validation relative L2 over supervised jet channels",
+  "target_l2re": 0.0655,
+  "target_source": "Bu, Byun & Lee, ICLR 2026, Table 2",
+  "test_points": 4096,
+  "train_points": 1024,
+  "validation_points": 2048,
+  "warm_start_source_mode": "value",
+  "warm_started": true
+}

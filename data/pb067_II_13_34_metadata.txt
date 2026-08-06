@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb067
+description: AIF equation 067
+variables: x0, x1, x2
+
+formula_sympy:
+x0*x1/(sqrt(1 - x1**2/(x2**2)))

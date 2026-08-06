@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb119
+description: AIF equation 119
+variables: x0, x1, x2, x3, x4, x5, x6
+
+formula_sympy:
+1*x2**2*x3**2*(x1/x0)**2*(x0/x1 - sin(x6)**2 + x1/x0)/((4*pi)*(x4**2*x5**2))

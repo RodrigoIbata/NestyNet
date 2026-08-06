@@ -1,0 +1,6 @@
+include LICENSE
+include README.md
+recursive-include nestynet *.py
+recursive-include nestynet_extras *.py
+
+# keep sdists reproducible and lean

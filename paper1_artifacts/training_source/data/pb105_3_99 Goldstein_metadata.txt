@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb105
+description: AIF equation 105
+variables: x0, x1, x2, x3, x4, x5, x6
+
+formula_sympy:
+sqrt(2*x0**2*x1**2*x6/((x2*(x3*x4*x5**2)**2)) + 1)

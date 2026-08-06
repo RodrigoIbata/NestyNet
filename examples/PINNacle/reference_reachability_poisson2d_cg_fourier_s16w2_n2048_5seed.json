@@ -1,0 +1,55 @@
+{
+  "all_pass": true,
+  "boundary_points": 0,
+  "case_name": "Poisson2d-CG",
+  "checkpoint_every": 50,
+  "coordinate_map": "poisson2d-cg-fourier",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "reference_reachability_poisson2d_cg_fourier_s16w2_n2048_seed123.json": "6e686efc44e5273f",
+    "reference_reachability_poisson2d_cg_fourier_s16w2_n2048_seed2025.json": "3e260b057703490a",
+    "reference_reachability_poisson2d_cg_fourier_s16w2_n2048_seed314.json": "f50503d65ae29bc6",
+    "reference_reachability_poisson2d_cg_fourier_s16w2_n2048_seed42.json": "5b2c684717e53bd3",
+    "reference_reachability_poisson2d_cg_fourier_s16w2_n2048_seed7.json": "4cb89022eff976cc"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "value_l2re": {
+      "mean": 0.0034664479188383206,
+      "range": [
+        0.002767126377684068,
+        0.005165706482652141
+      ],
+      "sample_std": 0.0009696372247900222
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 26,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 1,
+  "parameter_count": 896,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.24240894537330912,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 2,
+  "segments": 16,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.0143,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (NTK)",
+  "test_points": 324,
+  "train_points": 2048,
+  "validation_points": 324,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb064
+description: AIF equation 064
+variables: x0, x1
+
+formula_sympy:
+x0*x1/(1 - x0*x1/3) + 1

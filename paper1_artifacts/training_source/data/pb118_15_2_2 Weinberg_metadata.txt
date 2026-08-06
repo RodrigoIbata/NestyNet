@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb118
+description: AIF equation 118
+variables: x0, x1, x2, x3, x4, x5
+
+formula_sympy:
+-(x1*x5**4/(x2**2) + x3**2*x5**2*(1 - 2*x4))/(8*pi*x0)

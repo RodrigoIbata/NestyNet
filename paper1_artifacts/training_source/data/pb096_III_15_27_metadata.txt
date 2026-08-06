@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb096
+description: AIF equation 096
+variables: x0, x1, x2
+
+formula_sympy:
+2*pi*x0/((x1*x2))

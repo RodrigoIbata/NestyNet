@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nestynet.local/examples/PINNacle/result_schema.json",
+  "title": "PINNacle Benchmark Bundle",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at_utc",
+    "started_at_utc",
+    "profile",
+    "seeds",
+    "requested_cases",
+    "runner",
+    "aggregate",
+    "runs"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "generated_at_utc": {
+      "type": "string"
+    },
+    "started_at_utc": {
+      "type": "string"
+    },
+    "profile": {
+      "type": "string",
+      "enum": ["smoke", "dev", "full"]
+    },
+    "seeds": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "requested_cases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "runner": {
+      "type": "object",
+      "required": ["script", "python", "repo_root", "output_dir"],
+      "properties": {
+        "script": { "type": "string" },
+        "python": { "type": "string" },
+        "repo_root": { "type": "string" },
+        "output_dir": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "aggregate": {
+      "type": "object",
+      "required": ["run_count", "case_count", "status_counts", "case_rows"],
+      "properties": {
+        "run_count": { "type": "integer" },
+        "case_count": { "type": "integer" },
+        "status_counts": {
+          "type": "object",
+          "additionalProperties": { "type": "integer" }
+        },
+        "case_rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "case_name",
+              "case_slug",
+              "fidelity_tier",
+              "run_count",
+              "ok_count",
+              "failed_count",
+              "primary_metric_name",
+              "mean_process_wall_s"
+            ],
+            "properties": {
+              "case_name": { "type": "string" },
+              "case_slug": { "type": "string" },
+              "fidelity_tier": { "type": ["string", "null"] },
+              "run_count": { "type": "integer" },
+              "ok_count": { "type": "integer" },
+              "failed_count": { "type": "integer" },
+              "primary_metric_name": { "type": "string" },
+              "primary_metric_mean": { "type": ["number", "null"] },
+              "primary_metric_min": { "type": ["number", "null"] },
+              "primary_metric_max": { "type": ["number", "null"] },
+              "mean_process_wall_s": { "type": "number" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "runs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "case_name",
+          "case_slug",
+          "script",
+          "env_prefix",
+          "seed",
+          "profile",
+          "status",
+          "returncode",
+          "started_at_utc",
+          "finished_at_utc",
+          "process_wall_s",
+          "log_path",
+          "summary_source_path",
+          "primary_metric",
+          "headline_metrics",
+          "raw_summary"
+        ],
+        "properties": {
+          "case_name": { "type": "string" },
+          "case_slug": { "type": "string" },
+          "script": { "type": "string" },
+          "env_prefix": { "type": "string" },
+          "seed": { "type": "integer" },
+          "profile": { "type": "string" },
+          "status": {
+            "type": "string",
+            "enum": ["ok", "failed", "missing_summary"]
+          },
+          "returncode": { "type": "integer" },
+          "started_at_utc": { "type": "string" },
+          "finished_at_utc": { "type": "string" },
+          "process_wall_s": { "type": "number" },
+          "log_path": { "type": "string" },
+          "summary_source_path": { "type": "string" },
+          "copied_summary_path": { "type": ["string", "null"] },
+          "fidelity_tier": { "type": ["string", "null"] },
+          "fidelity": { "type": ["string", "null"] },
+          "device": { "type": ["string", "null"] },
+          "parameter_count": { "type": ["integer", "null"] },
+          "reported_wall_s": { "type": ["number", "null"] },
+          "final_loss": { "type": ["number", "null"] },
+          "primary_metric": {
+            "type": "object",
+            "required": ["name", "value", "objective"],
+            "properties": {
+              "name": { "type": "string" },
+              "value": { "type": ["number", "null"] },
+              "objective": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
+          "headline_metrics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "value", "objective"],
+              "properties": {
+                "name": { "type": "string" },
+                "value": { "type": "number" },
+                "objective": { "type": "string" }
+              },
+              "additionalProperties": false
+            }
+          },
+          "error": { "type": ["string", "null"] },
+          "log_tail": { "type": "string" },
+          "raw_summary": {}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

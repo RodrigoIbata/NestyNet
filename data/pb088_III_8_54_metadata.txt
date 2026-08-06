@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb088
+description: AIF equation 088
+variables: x0, x1, x2
+
+formula_sympy:
+sin(x0*x1/((x2/((2*pi)))))**2

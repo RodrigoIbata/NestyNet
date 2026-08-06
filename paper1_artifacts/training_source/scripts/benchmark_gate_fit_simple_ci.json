@@ -1,0 +1,11 @@
+{
+  "min_speedup_full": 0.85,
+  "min_speedup_staged": 0.75,
+  "max_loss_regress_rel": 0.10,
+  "max_loss_regress_abs": 1e-6,
+  "max_val_loss_regress_rel": 0.10,
+  "max_val_loss_regress_abs": 1e-6,
+  "baseline_floor": 1e-12,
+  "required_cases_min": 3,
+  "required_case_names": ["small", "medium", "large"]
+}

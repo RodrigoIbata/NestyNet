@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb027
+description: AIF equation 027
+variables: x0, x1
+
+formula_sympy:
+x0/x1

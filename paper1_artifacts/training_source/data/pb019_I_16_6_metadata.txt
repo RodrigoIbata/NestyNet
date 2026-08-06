@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb019
+description: AIF equation 019
+variables: x0, x1, x2
+
+formula_sympy:
+(x1 + x2)/(1 + x1*x2/(x0**2))

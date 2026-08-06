@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb087
+description: AIF equation 087
+variables: x0, x1, x2
+
+formula_sympy:
+2*x0*x1/((x2/((2*pi))))

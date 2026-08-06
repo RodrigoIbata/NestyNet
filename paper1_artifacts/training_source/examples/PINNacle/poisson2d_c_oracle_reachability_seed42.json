@@ -1,0 +1,51 @@
+{
+  "case_name": "Poisson2d-C",
+  "experiment": "independent-MFS-supervised representation reachability",
+  "not_a_pinn_result": true,
+  "seed": 42,
+  "target_l2re": 0.0094,
+  "passed_independent_population_target": true,
+  "matched_official_protocol_target": false,
+  "comparison_distribution_changed": true,
+  "official_reference_loaded_during_training_or_selection": false,
+  "official_reference_revealed_after_frozen_test": true,
+  "model": {
+    "segments": 24,
+    "segment_width": 2,
+    "parameter_count": 192,
+    "initialization": "supervised greedy canonical, orthogonalize=false",
+    "optimizer": "native bucketed direct-solve LM",
+    "selected_iteration": 4000
+  },
+  "clouds": {
+    "train_points": 4096,
+    "validation_points": 8192,
+    "test_points": 16384,
+    "train_hash": "8df19c126b0f31a2",
+    "validation_hash": "2705bba1c02c5029",
+    "test_hash": "d5f3997d7ad37026",
+    "all_pairwise_overlap_counts": 0
+  },
+  "selected": {
+    "train_oracle_l2re": 0.005714541459789683,
+    "validation_oracle_l2re": 0.006649434159535936,
+    "untouched_test_oracle_l2re": 0.007206858052477922,
+    "official_mesh_l2re_after_reveal": 0.01428004614083606,
+    "independent_population_ratio_to_named_target": 0.7666870279231832,
+    "official_mesh_ratio_to_named_target": 1.5191538447697936,
+    "parameter_hash": "7cc2e21f42dca353"
+  },
+  "oracle_certificate": {
+    "coefficient_hash": "4e37ade318f8971ff96972cdf9d06cd7e35314ebaa7b3ee8d142481bdc122dd4",
+    "source_count": 480,
+    "minimum_source_clearance": 0.03,
+    "all_sources_outside_physical_domain": true,
+    "independent_boundary_sample_count": 32768,
+    "boundary_rms": 2.7456904744569604e-12,
+    "boundary_max_abs": 1.3374745755356798e-11,
+    "relative_l2_to_720-source_reference": 4.653948545801105e-13,
+    "retained_condition_number": 6470708290182.725,
+    "coefficient_l2": 5.205830934596626,
+    "coefficient_linf": 1.2875876165614386
+  }
+}

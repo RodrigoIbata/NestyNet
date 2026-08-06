@@ -1,0 +1,77 @@
+{
+  "all_pass": true,
+  "boundary_points": 2048,
+  "case_name": "Wave2d-MS",
+  "checkpoint_every": 50,
+  "coordinate_map": "wave2d-ms-fourier",
+  "experiment": "analytic-oracle supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "oracle_reachability_wave2d_ms_fourier_s24w3_seed123.json": "2aa8f61815192895",
+    "oracle_reachability_wave2d_ms_fourier_s24w3_seed2025.json": "dceed79162f1f843",
+    "oracle_reachability_wave2d_ms_fourier_s24w3_seed314.json": "4a764c44c4d6dcbd",
+    "oracle_reachability_wave2d_ms_fourier_s24w3_seed42.json": "1a64c647da45f81d",
+    "oracle_reachability_wave2d_ms_fourier_s24w3_seed7.json": "607af3730225753b"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "gradient_l2re": {
+      "mean": 0.003068004018151835,
+      "range": [
+        0.0010449858951903286,
+        0.004499167749309192
+      ],
+      "sample_std": 0.0012649546626647263
+    },
+    "hessian_diagonal_l2re": {
+      "mean": 0.029539448756930924,
+      "range": [
+        0.011948543459242202,
+        0.040721335374774965
+      ],
+      "sample_std": 0.01060531834754026
+    },
+    "pde_normalized_rms": {
+      "mean": 18.7017671966492,
+      "range": [
+        18.325443483257164,
+        19.251962236594007
+      ],
+      "sample_std": 0.34394471776476865
+    },
+    "value_l2re": {
+      "mean": 0.0004785445457116121,
+      "range": [
+        0.00017994279269956763,
+        0.0007401980823897626
+      ],
+      "sample_std": 0.00020974977045175547
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 10,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "official_reference_after_reveal": null,
+  "parameter_count": 864,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.00048731623799553166,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 3,
+  "segments": 24,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.982,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (vPINN)",
+  "test_points": 8192,
+  "train_points": 4096,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

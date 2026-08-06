@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb073
+description: AIF equation 073
+variables: x0, x1
+
+formula_sympy:
+x0*x1**2

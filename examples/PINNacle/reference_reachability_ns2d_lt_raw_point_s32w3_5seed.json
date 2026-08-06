@@ -1,0 +1,87 @@
+{
+  "all_pass": true,
+  "boundary_points": 0,
+  "case_name": "NS2d-LT",
+  "checkpoint_every": 50,
+  "coordinate_map": "raw",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "reference_reachability_ns2d_lt_raw_point_s32w3_seed123.json": "1b50542cb4bddef3",
+    "reference_reachability_ns2d_lt_raw_point_s32w3_seed2025.json": "38c41f7cf7289ee4",
+    "reference_reachability_ns2d_lt_raw_point_s32w3_seed314.json": "955d6b935902a88b",
+    "reference_reachability_ns2d_lt_raw_point_s32w3_seed42.json": "f450a4020db4d098",
+    "reference_reachability_ns2d_lt_raw_point_s32w3_seed7.json": "35aeb55e925581ec"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "value_channel_0_l2re": {
+      "mean": 0.7654566501928943,
+      "range": [
+        0.5342394623243797,
+        1.3106020420049915
+      ],
+      "sample_std": 0.3098844904116517
+    },
+    "value_channel_1_l2re": {
+      "mean": 0.7615061282301631,
+      "range": [
+        0.7483787621019138,
+        0.7812840366574194
+      ],
+      "sample_std": 0.013900425638148165
+    },
+    "value_channel_2_l2re": {
+      "mean": 0.07476067576667651,
+      "range": [
+        0.005291333992529255,
+        0.34615866629969844
+      ],
+      "sample_std": 0.1517239816744849
+    },
+    "value_l2re": {
+      "mean": 0.08148259712897424,
+      "range": [
+        0.010571072204009366,
+        0.34628121610158646
+      ],
+      "sample_std": 0.14811736523947996
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 3,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 3,
+  "parameter_count": 1440,
+  "partition": {
+    "combination_rule": "test=0, validation=1, train=2..9",
+    "full_point_count": 263007,
+    "spatial_nodes": 5157,
+    "spatial_rule": "deterministic pointwise space-time partition; spatial nodes may occur at different times across splits",
+    "temporal_rule": "flattened space-time index mod 10",
+    "time_slices": 51
+  },
+  "pass_count": 5,
+  "r_cap_from_mean": 0.08400267745255076,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 3,
+  "segments": 32,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.97,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (L-BFGS; all methods near unit error)",
+  "test_points": 8192,
+  "train_points": 8192,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

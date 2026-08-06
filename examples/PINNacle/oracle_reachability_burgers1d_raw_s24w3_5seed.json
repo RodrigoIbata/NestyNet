@@ -1,0 +1,122 @@
+{
+  "all_pass": true,
+  "boundary_points": 2048,
+  "case_name": "Burgers1d",
+  "checkpoint_every": 50,
+  "coordinate_map": "raw",
+  "experiment": "analytic-oracle supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "oracle_reachability_burgers1d_raw_s24w3_seed123.json": "05c8b2e963361d8f",
+    "oracle_reachability_burgers1d_raw_s24w3_seed2025.json": "7552567b95fb8f11",
+    "oracle_reachability_burgers1d_raw_s24w3_seed314.json": "fd08674db01f0358",
+    "oracle_reachability_burgers1d_raw_s24w3_seed42.json": "1903dabb99d4c28e",
+    "oracle_reachability_burgers1d_raw_s24w3_seed7.json": "b771ff4b1335be42"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "gradient_l2re": {
+      "mean": 0.0680665984547004,
+      "range": [
+        0.05113260892640215,
+        0.07850766500866226
+      ],
+      "sample_std": 0.010305859084124727
+    },
+    "hessian_diagonal_l2re": {
+      "mean": 0.23817483228550548,
+      "range": [
+        0.18166545937953957,
+        0.2704534084035058
+      ],
+      "sample_std": 0.03467273153466511
+    },
+    "pde_error_from_oracle_residual_normalized_rms": {
+      "mean": 1.091594534032725,
+      "range": [
+        0.8412798606706996,
+        1.2082495481959228
+      ],
+      "sample_std": 0.1492296743925625
+    },
+    "pde_normalized_rms": {
+      "mean": 1.091594534032716,
+      "range": [
+        0.8412798606706878,
+        1.2082495481958901
+      ],
+      "sample_std": 0.1492296743925557
+    },
+    "pde_oracle_normalized_rms": {
+      "mean": 3.600544746479323e-13,
+      "range": [
+        3.3994152953410554e-13,
+        3.758165809114691e-13
+      ],
+      "sample_std": 1.510820438809788e-14
+    },
+    "value_l2re": {
+      "mean": 0.0037816169049121,
+      "range": [
+        0.0030904367357073247,
+        0.00439759938000541
+      ],
+      "sample_std": 0.0004930948663599029
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 2,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "official_reference_after_reveal": {
+    "exact_oracle_vs_official_l2re": {
+      "mean": 0.01326270864691822,
+      "range": [
+        0.01326270864691822,
+        0.01326270864691822
+      ],
+      "sample_std": 0.0
+    },
+    "loaded_after_frozen_test": true,
+    "model_vs_exact_on_official_nodes_l2re": {
+      "mean": 0.005463263526427345,
+      "range": [
+        0.004614432581610494,
+        0.006442223280447629
+      ],
+      "sample_std": 0.0008443975924370994
+    },
+    "model_vs_official_l2re": {
+      "mean": 0.014318009152651155,
+      "range": [
+        0.014016294671965432,
+        0.014751260905286018
+      ],
+      "sample_std": 0.00030859410985390774
+    },
+    "pass_count": 0,
+    "point_count": 1111
+  },
+  "output_dim": 1,
+  "parameter_count": 288,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.28433209811369176,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 3,
+  "segments": 24,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.0133,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (L-BFGS)",
+  "test_points": 8192,
+  "train_points": 4096,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

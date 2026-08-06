@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb025
+description: AIF equation 025
+variables: x0, x1
+
+formula_sympy:
+arcsin(x0*sin(x1))

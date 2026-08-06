@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb079
+description: AIF equation 079
+variables: x0, x1, x2, x3, x4
+
+formula_sympy:
+x0/(exp((-x3)*x4/((x1*x2))) + exp(x3*x4/((x1*x2))))

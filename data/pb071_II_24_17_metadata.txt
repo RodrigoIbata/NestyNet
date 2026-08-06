@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb071
+description: AIF equation 071
+variables: x0, x1, x2
+
+formula_sympy:
+sqrt(x0**2/(x1**2) - pi**2/(x2**2))

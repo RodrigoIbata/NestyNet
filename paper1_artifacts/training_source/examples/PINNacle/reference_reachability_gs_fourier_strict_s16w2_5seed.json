@@ -1,0 +1,79 @@
+{
+  "all_pass": true,
+  "boundary_points": 0,
+  "case_name": "GS",
+  "checkpoint_every": 50,
+  "coordinate_map": "gs-fourier",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "reference_reachability_gs_fourier_strict_s16w2_seed123.json": "6737ad03071c8ded",
+    "reference_reachability_gs_fourier_strict_s16w2_seed2025.json": "25bda3da50605151",
+    "reference_reachability_gs_fourier_strict_s16w2_seed314.json": "389d68c5539ecaa3",
+    "reference_reachability_gs_fourier_strict_s16w2_seed42.json": "1874461469413493",
+    "reference_reachability_gs_fourier_strict_s16w2_seed7.json": "a2915b57f99ce509"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "value_channel_0_l2re": {
+      "mean": 0.06025820182224334,
+      "range": [
+        0.05649209583971891,
+        0.06310684712637595
+      ],
+      "sample_std": 0.002542073835529954
+    },
+    "value_channel_1_l2re": {
+      "mean": 0.5243305928369125,
+      "range": [
+        0.4864967411010912,
+        0.562275013731091
+      ],
+      "sample_std": 0.030071138188055315
+    },
+    "value_l2re": {
+      "mean": 0.0644715781080778,
+      "range": [
+        0.06093454789175357,
+        0.06743821722920089
+      ],
+      "sample_std": 0.0026394634350839405
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 33,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 2,
+  "parameter_count": 2240,
+  "partition": {
+    "combination_rule": "test if either axis is test; else validation if either axis is validation; else train",
+    "full_point_count": 210000,
+    "spatial_nodes": 10000,
+    "spatial_rule": "node_index mod 10: test=0, validation=1, train=2..9",
+    "temporal_rule": "time_index mod 10: test=0, validation=1, train=2..9",
+    "time_slices": 21
+  },
+  "pass_count": 5,
+  "r_cap_from_mean": 0.8069033555454043,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 2,
+  "segments": 16,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.0799,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (FBPINN)",
+  "test_points": 8192,
+  "train_points": 8192,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

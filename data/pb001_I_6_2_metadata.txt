@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb001
+description: AIF equation 001
+variables: x0, x1
+
+formula_sympy:
+exp(-(x1/x0)**2/2)/((x0*sqrt(2*pi)))

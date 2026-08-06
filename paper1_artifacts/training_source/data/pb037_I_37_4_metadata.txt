@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb037
+description: AIF equation 037
+variables: x0, x1, x2
+
+formula_sympy:
+x0 + x1 + 2*sqrt(x0*x1)*cos(x2)

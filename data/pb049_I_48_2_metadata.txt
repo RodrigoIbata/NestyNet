@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb049
+description: AIF equation 049
+variables: x0, x1, x2
+
+formula_sympy:
+x0*x2**2/(sqrt(1 - x1**2/(x2**2)))

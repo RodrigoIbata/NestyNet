@@ -1,0 +1,102 @@
+{
+  "case_name": "Poisson2d-C",
+  "comparison_distribution_changed": true,
+  "experiment": "five-seed independent-MFS-supervised representation reachability",
+  "frozen_config": {
+    "boundary_layer_fraction": 0.0,
+    "boundary_training_points": 0,
+    "lm_epochs": 4000,
+    "model_scale": 0.1,
+    "parameter_count": 192,
+    "segment_width": 2,
+    "segments": 24,
+    "test_points": 16384,
+    "train_points": 4096,
+    "training_coordinates": "independent-mfs",
+    "training_values": "mfs",
+    "validation_points": 8192
+  },
+  "independent_population_test": {
+    "maximum": 0.00995156224901729,
+    "mean": 0.007932051225510394,
+    "mean_ratio_to_target": 0.8438352367564249,
+    "median": 0.0073082799547703,
+    "minimum": 0.006697140491232412,
+    "pass_count": 4,
+    "pass_fraction": 0.8,
+    "sample_standard_deviation": 0.0013073763737967959
+  },
+  "not_a_pinn_result": true,
+  "official_mesh_after_reveal": {
+    "maximum": 0.018090091965831043,
+    "mean": 0.01487025159261808,
+    "mean_ratio_to_target": 1.5819416587891575,
+    "median": 0.01428004614083606,
+    "minimum": 0.012511664749053433,
+    "pass_count": 0,
+    "pass_fraction": 0.0,
+    "sample_standard_deviation": 0.002062660612269787
+  },
+  "official_reference_loaded_during_training_or_selection": false,
+  "oracle": {
+    "boundary_check": {
+      "inner_rms": 3.3012471411269433e-12,
+      "max_abs": 1.3374745755356798e-11,
+      "outer_rms": 2.044358010782006e-12,
+      "point_count": 32768,
+      "rms": 2.7456904744569604e-12
+    },
+    "coefficient_hash": "4e37ade318f8971ff96972cdf9d06cd7e35314ebaa7b3ee8d142481bdc122dd4",
+    "oracle_vs_official_l2re": 2.838848469069784e-05
+  },
+  "runs": [
+    {
+      "official_mesh_l2re_after_reveal": 0.015327557745416737,
+      "parameter_hash": "75c8e063d80f5cad",
+      "seed": 7,
+      "selected_iteration": 4000,
+      "untouched_test_oracle_l2re": 0.008496415380054042,
+      "validation_oracle_l2re": 0.008816437925579736
+    },
+    {
+      "official_mesh_l2re_after_reveal": 0.01428004614083606,
+      "parameter_hash": "7cc2e21f42dca353",
+      "seed": 42,
+      "selected_iteration": 4000,
+      "untouched_test_oracle_l2re": 0.007206858052477922,
+      "validation_oracle_l2re": 0.006649434159535936
+    },
+    {
+      "official_mesh_l2re_after_reveal": 0.012511664749053433,
+      "parameter_hash": "317e04f250a06e18",
+      "seed": 123,
+      "selected_iteration": 4000,
+      "untouched_test_oracle_l2re": 0.006697140491232412,
+      "validation_oracle_l2re": 0.0063659579162382565
+    },
+    {
+      "official_mesh_l2re_after_reveal": 0.018090091965831043,
+      "parameter_hash": "489ad8c7a9d9be8d",
+      "seed": 314,
+      "selected_iteration": 4000,
+      "untouched_test_oracle_l2re": 0.00995156224901729,
+      "validation_oracle_l2re": 0.010165706714891655
+    },
+    {
+      "official_mesh_l2re_after_reveal": 0.014141897361953135,
+      "parameter_hash": "e8557be03cceb63b",
+      "seed": 2025,
+      "selected_iteration": 4000,
+      "untouched_test_oracle_l2re": 0.0073082799547703,
+      "validation_oracle_l2re": 0.007399385598339923
+    }
+  ],
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "target_l2re": 0.0094
+}

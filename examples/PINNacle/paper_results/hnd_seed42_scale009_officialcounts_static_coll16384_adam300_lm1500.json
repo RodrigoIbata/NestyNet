@@ -1,0 +1,50 @@
+{
+  "case_name": "HNd",
+  "config": {
+    "adam_adaptive_alpha": 0.1,
+    "adam_adaptive_every": 50,
+    "adam_adaptive_mode": "none",
+    "adam_compare_epochs": 500,
+    "adam_epochs": 0,
+    "adam_lr": 0.001,
+    "adam_weight_decay": 0.0,
+    "bc_weight": 20.0,
+    "dimension": 5,
+    "ic_weight": 20.0,
+    "lm_adaptive_alpha": 0.1,
+    "lm_adaptive_mode": "none",
+    "lm_epochs": 500,
+    "load_path": "hnd_seed42_scale009_officialcounts_static_coll16384_adam300_lm1000.pt",
+    "model_scale": 0.09,
+    "n_bc": 2048,
+    "n_collocation": 16384,
+    "n_ic": 2048,
+    "num_segments": 32,
+    "optimizer_schedule": "lm",
+    "pde_weight": 1.0,
+    "save_path": "hnd_seed42_scale009_officialcounts_static_coll16384_adam300_lm1500.pt",
+    "static_points": true,
+    "t_max": 1.0
+  },
+  "device": "cpu",
+  "fidelity": "official_heat_nd",
+  "metrics": {
+    "adam_continue_final_loss": null,
+    "adam_final_loss": null,
+    "bc_rmse": 0.0012360261536298622,
+    "final_loss": 1.939065816568641e-05,
+    "ic_rmse": 0.00023339252785395636,
+    "lm_final_loss": 1.939065816568641e-05,
+    "residual": {
+      "max_abs": 0.030880519453997834,
+      "mean_abs": 0.0026893761850822996,
+      "p95_abs": 0.007171808266985068,
+      "rms": 0.003677529554185723
+    },
+    "validation_l2re": 0.00010833988119142828,
+    "validation_rmse": 0.00027943710239479105
+  },
+  "parameter_count": 1536,
+  "seed": 42,
+  "wall_s": 429.9577200000058
+}

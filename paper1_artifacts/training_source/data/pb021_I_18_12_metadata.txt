@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb021
+description: AIF equation 021
+variables: x0, x1, x2
+
+formula_sympy:
+x0*x1*sin(x2)

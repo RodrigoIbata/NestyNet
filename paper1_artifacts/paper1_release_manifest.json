@@ -1,0 +1,24 @@
+{
+  "artifact_training_source_identity": {
+    "file_count": 167,
+    "scheme": "nestynet-paper1-training-source-sha256-v1",
+    "sha256": "ff99820fbcb84e54108a63ed0ccb5a774f83e0efcae00ed7f5d0d108849d7aa2"
+  },
+  "policy": "immutable_paper_capsule_with_evolving_release_source",
+  "release_source_identity": {
+    "file_count": 167,
+    "scheme": "nestynet-paper1-training-source-sha256-v1",
+    "sha256": "ff99820fbcb84e54108a63ed0ccb5a774f83e0efcae00ed7f5d0d108849d7aa2"
+  },
+  "schema_version": 1,
+  "training_source_capsule": {
+    "bytes": 4746005,
+    "filename": "paper1_source_ff99820f.tar.gz",
+    "sha256": "7cfc219254ea7d6fa50e35215a5e3a4dbc69defd7b87d8586309ce3fb90489a7"
+  },
+  "training_source_snapshot": {
+    "file_count": 898,
+    "scheme": "nestynet-paper1-source-snapshot-sha256-v1",
+    "sha256": "b1381acb0d90daf0769bac97c448b54daec15d4846214f51211a4a34af1ec900"
+  }
+}

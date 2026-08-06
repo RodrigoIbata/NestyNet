@@ -1,0 +1,55 @@
+{
+  "all_pass": true,
+  "boundary_points": 0,
+  "case_name": "Heat2d-CG",
+  "checkpoint_every": 50,
+  "coordinate_map": "heat2d-cg-fourier",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "reference_reachability_heat2d_cg_fourier_interp_s16w2_seed123.json": "d6672a0aca9ff8db",
+    "reference_reachability_heat2d_cg_fourier_interp_s16w2_seed2025.json": "b4cbaf64344fa753",
+    "reference_reachability_heat2d_cg_fourier_interp_s16w2_seed314.json": "a94cc00d4c93f68b",
+    "reference_reachability_heat2d_cg_fourier_interp_s16w2_seed42.json": "4987577adc739d69",
+    "reference_reachability_heat2d_cg_fourier_interp_s16w2_seed7.json": "a2733eddfaaf3719"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "value_l2re": {
+      "mean": 0.005216679525612388,
+      "range": [
+        0.0032259481466713354,
+        0.006532137840349108
+      ],
+      "sample_std": 0.0013423728068931654
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 27,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 1,
+  "parameter_count": 928,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.2182711098582589,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 2,
+  "segments": 16,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.0239,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (LAAF)",
+  "test_points": 8192,
+  "train_points": 8192,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

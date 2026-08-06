@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nestynet"
+version = "0.2.0"
+requires-python = ">=3.10"
+license = {text = "MPL-2.0"}
+dependencies = [
+    "torch>=2.6",
+    "numpy>=2.2",
+    "scipy>=1.15",
+    "pandas>=2.2",
+    "psutil>=7.0"
+]
+
+[project.optional-dependencies]
+astro = ["astropy>=5"]
+dev = ["pytest>=7", "ruff>=0.4", "mypy>=1.10", "IPython>=8.0", "matplotlib>=3.5", "seaborn>=0.12", "tqdm>=4.65", "sympy>=1.12"]
+docs = ["sphinx>=7", "sphinx-rtd-theme>=2.0"]
+mcp = ["mcp>=1.0"]
+
+[tool.setuptools.packages.find]
+include = ["nestynet*", "nestynet_extras*"]
+exclude = ["data", "tests", "examples"]
+
+[project.scripts]
+nestynet-fit = "nestynet.cli:main"
+nestynet-mcp-server = "nestynet.mcp.server:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+extend-select = ["E", "F", "W", "I"]
+ignore = ["E501", "E701", "E702", "E731", "E741", "E743", "F403"]
+
+[tool.ruff.lint.per-file-ignores]
+# Standalone examples may configure sys.path, caches, or plotting backends before imports.
+"bench/bench_lm_lbfgs_escape.py" = ["E402"]
+"bench/bench_matfree_adaptive_rtol.py" = ["E402"]
+"bench/bench_matfree_matvec.py" = ["E402"]
+"bench/bench_matfree_precond.py" = ["E402"]
+"bench/bench_matfree_rtol.py" = ["E402"]
+"bench/bench_matfree_spla.py" = ["E402"]
+"examples/PDEs/Burgers1D_periodic_IC.py" = ["E402"]
+"examples/PDEs/Euler_Lagrange_AllenCahn.py" = ["E402"]
+"examples/PDEs/Euler_Lagrange_simple.py" = ["E402"]
+"examples/PDEs/FokkerPlanck_forecasting.py" = ["E402"]
+"examples/PDEs/FokkerPlanck_forecasting_2Dconditional.py" = ["E402"]
+"examples/PDEs/FokkerPlanck_forecasting_conditional.py" = ["E402"]
+"examples/PDEs/IC_HelloWorld.py" = ["E402"]
+"examples/PDEs/Poisson_2D_Gravity.py" = ["E402"]
+"examples/PDEs/Poisson_PDE.py" = ["E402"]
+"examples/PDEs/Poisson_PDE_DualSeg.py" = ["E402"]
+"examples/PINNacle/official_heat2d_vc_repro.py" = ["E402"]
+"examples/PINNacle/official_heatnd_repro.py" = ["E402"]
+"examples/PINNacle/official_wave1d_repro.py" = ["E402"]
+"examples/canonical_prior/benchmark_aifeynman.py" = ["E402"]
+"examples/canonical_prior/merge_benchmark_results.py" = ["E402"]
+"examples/canonical_prior/plot_preview.py" = ["E402"]
+"examples/canonical_prior_errors/benchmark_aifeynman.py" = ["E402"]
+"examples/canonical_prior_errors/merge_benchmark_results.py" = ["E402"]
+"examples/canonical_prior_errors/plot_preview.py" = ["E402"]
+"examples/fitting/LM_Adam_LBFGS_compared.py" = ["E402"]
+"examples/fitting/_smoke_lm.py" = ["E402"]
+"examples/fitting/benchmark_direct_vs_matfree.py" = ["E402"]
+"examples/fitting/benchmark_fit_ras.py" = ["E402"]
+"examples/fitting/benchmark_fit_simple.py" = ["E402"]
+"examples/fitting/benchmark_hard_block_sweep.py" = ["E402"]
+"examples/fitting/benchmark_segmented_vs_autograd.py" = ["E402"]
+"examples/fitting/compare_normalized_tilt_vs_p_model.py" = ["E402"]
+"examples/fitting/fit_errors_in_variables.py" = ["E402"]
+"examples/fitting/fit_simple_compare_cached_parallel.py" = ["E402"]
+"examples/fitting/fit_uncertainties.py" = ["E402"]
+"examples/loss_criteria/Gaussian_loglike_LM.py" = ["E402"]
+"tests/model_tests/G_WNs_Model/test_g_wns_model_varpro_jvp_vjp_adjoint_audit.py" = ["E402"]

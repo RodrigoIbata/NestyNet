@@ -1,0 +1,74 @@
+{
+  "all_pass": true,
+  "boundary_points": 2048,
+  "case_name": "Wave1d-C",
+  "checkpoint_every": 50,
+  "experiment": "analytic-oracle supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "oracle_reachability_wave1d_c_value_s24_seed123.json": "21470b96aa27e4b1",
+    "oracle_reachability_wave1d_c_value_s24_seed2718.json": "b49e3159be4e8b22",
+    "oracle_reachability_wave1d_c_value_s24_seed314.json": "64ff50c419178235",
+    "oracle_reachability_wave1d_c_value_s24_seed42.json": "ec37a2d0249d92e8",
+    "oracle_reachability_wave1d_c_value_s24_seed7.json": "85061ae770a2670b"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "gradient_l2re": {
+      "mean": 0.003556555918061422,
+      "range": [
+        0.0026077900430624807,
+        0.005186960024125242
+      ],
+      "sample_std": 0.0010718661705835532
+    },
+    "hessian_diagonal_l2re": {
+      "mean": 0.012219506978652381,
+      "range": [
+        0.007939999197026228,
+        0.017908852100659744
+      ],
+      "sample_std": 0.003799380146327107
+    },
+    "pde_normalized_rms": {
+      "mean": 0.4465841776039117,
+      "range": [
+        0.2813115559566655,
+        0.6945342897009502
+      ],
+      "sample_std": 0.1624956066889492
+    },
+    "value_l2re": {
+      "mean": 0.0006495829568377544,
+      "range": [
+        0.000314583739957786,
+        0.0009387563071417796
+      ],
+      "sample_std": 0.00023133781788690447
+    }
+  },
+  "mode": "value",
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "parameter_count": 192,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.009917297050958082,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2718
+  ],
+  "segment_width": 2,
+  "segments": 24,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.0655,
+  "target_source": "Bu, Byun & Lee, ICLR 2026, Table 2",
+  "test_points": 8192,
+  "train_points": 4096,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

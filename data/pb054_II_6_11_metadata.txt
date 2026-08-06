@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb054
+description: AIF equation 054
+variables: x0, x1, x2, x3
+
+formula_sympy:
+1*x1*cos(x2)/((4*pi*x0)*x3**2)

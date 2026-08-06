@@ -1,0 +1,27 @@
+# Direct dependencies in the environment used to validate the Paper I code
+# submission (Python 3.10.9). Install this file before the editable package:
+#
+#   python -m pip install -r requirements-paper1.txt
+#   python -m pip install -e . --no-deps
+#
+# These are intentional direct pins, not an OS-specific freeze of every
+# transitive package. PyTorch will select the appropriate CPU/CUDA wheel for
+# the install platform.
+
+torch==2.7.1
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.1
+psutil==7.0.0
+
+# Paper figures, formula evaluation, astronomy example, and MLP/GP baselines.
+matplotlib==3.10.3
+seaborn==0.13.2
+tqdm==4.65.0
+sympy==1.14.0
+IPython==8.37.0
+astropy==6.1.7
+scikit-learn==1.7.2
+
+# Test runner used for submission verification.
+pytest==9.0.2

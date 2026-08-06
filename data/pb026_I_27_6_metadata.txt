@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb026
+description: AIF equation 026
+variables: x0, x1, x2
+
+formula_sympy:
+1/(x2/x1 + 1/x0)

@@ -1,0 +1,110 @@
+{
+  "all_pass": true,
+  "boundary_points": 2048,
+  "case_name": "PInv",
+  "checkpoint_every": 50,
+  "coordinate_map": "raw",
+  "experiment": "analytic-oracle supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "oracle_reachability_pinv_raw_s16w2_seed123.json": "c4e26e58507b8e56",
+    "oracle_reachability_pinv_raw_s16w2_seed2025.json": "e2e22814daaf9383",
+    "oracle_reachability_pinv_raw_s16w2_seed314.json": "2748523fb7f61cb9",
+    "oracle_reachability_pinv_raw_s16w2_seed42.json": "3168e509789f61b9",
+    "oracle_reachability_pinv_raw_s16w2_seed7.json": "a0e1d5543d5dbd99"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "gradient_l2re": {
+      "mean": 0.0017582345425562402,
+      "range": [
+        0.000685445389216763,
+        0.0024765237210102333
+      ],
+      "sample_std": 0.0007978444645046754
+    },
+    "hessian_diagonal_l2re": {
+      "mean": 0.009421300872253001,
+      "range": [
+        0.004722718647137637,
+        0.012479377336697961
+      ],
+      "sample_std": 0.0035409418335968414
+    },
+    "pde_error_from_oracle_residual_normalized_rms": {
+      "mean": 0.06871507310478922,
+      "range": [
+        0.03407958469150239,
+        0.09154417875178418
+      ],
+      "sample_std": 0.026056058840820392
+    },
+    "pde_normalized_rms": {
+      "mean": 3.564727175504269,
+      "range": [
+        3.563842302678815,
+        3.5657292982192907
+      ],
+      "sample_std": 0.0008933946616392407
+    },
+    "pde_oracle_normalized_rms": {
+      "mean": 3.5642283735443785,
+      "range": [
+        3.564213491828537,
+        3.564259360777829
+      ],
+      "sample_std": 1.9291204094711867e-05
+    },
+    "value_coefficient_l2re": {
+      "mean": 8.792273223490455e-06,
+      "range": [
+        2.486999336479468e-06,
+        1.8008779250849694e-05
+      ],
+      "sample_std": 5.945231952064012e-06
+    },
+    "value_l2re": {
+      "mean": 0.00021241309667455356,
+      "range": [
+        6.807893235682767e-05,
+        0.0003076291663818687
+      ],
+      "sample_std": 0.00010697207553316047
+    },
+    "value_state_l2re": {
+      "mean": 0.0002808638137152129,
+      "range": [
+        8.87545193564072e-05,
+        0.00040719434975511456
+      ],
+      "sample_std": 0.00014203265586818753
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 2,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 1,
+  "parameter_count": 256,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.008669922313247085,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 2,
+  "segments": 16,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.0245,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (vPINN)",
+  "test_points": 8192,
+  "train_points": 4096,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

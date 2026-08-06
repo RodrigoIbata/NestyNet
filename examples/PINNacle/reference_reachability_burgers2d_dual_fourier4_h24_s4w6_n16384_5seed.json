@@ -1,0 +1,82 @@
+{
+  "all_pass": true,
+  "architecture": "dual",
+  "boundary_points": 0,
+  "case_name": "Burgers2d",
+  "checkpoint_every": 10,
+  "coordinate_map": "burgers2d-fourier4",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "hidden_dim": 24,
+  "initialization": "supervised dual canonical",
+  "input_hashes": {
+    "reference_reachability_burgers2d_dual_fourier4_h24_s4w6_n16384_seed123.json": "ce6983dece8cdf09",
+    "reference_reachability_burgers2d_dual_fourier4_h24_s4w6_n16384_seed2025.json": "522b9a9bf6030fff",
+    "reference_reachability_burgers2d_dual_fourier4_h24_s4w6_n16384_seed314.json": "48f31e3eda7e64a4",
+    "reference_reachability_burgers2d_dual_fourier4_h24_s4w6_n16384_seed42.json": "a5b30a5f28f75c95",
+    "reference_reachability_burgers2d_dual_fourier4_h24_s4w6_n16384_seed7.json": "17f52b28bb7ec1d3"
+  },
+  "lm_epochs": 120,
+  "metrics": {
+    "value_channel_0_l2re": {
+      "mean": 0.4365316303488372,
+      "range": [
+        0.42740027096117894,
+        0.45367072709698325
+      ],
+      "sample_std": 0.011065690791531873
+    },
+    "value_channel_1_l2re": {
+      "mean": 0.154760932425567,
+      "range": [
+        0.15269851788804042,
+        0.15616473217854013
+      ],
+      "sample_std": 0.0013415320218217572
+    },
+    "value_l2re": {
+      "mean": 0.2390174367054877,
+      "range": [
+        0.2354803822843297,
+        0.2457535818904855
+      ],
+      "sample_std": 0.004360151537463781
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 21,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 2,
+  "parameter_count": 3456,
+  "partition": {
+    "combination_rule": "test=0, validation=1, train=2..9",
+    "full_point_count": 139227,
+    "spatial_nodes": 12657,
+    "spatial_rule": "deterministic pointwise space-time partition; spatial nodes may occur at different times across splits",
+    "temporal_rule": "flattened space-time index mod 10",
+    "time_slices": 11
+  },
+  "pass_count": 5,
+  "r_cap_from_mean": 0.9192978334826449,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 6,
+  "segments": 4,
+  "selection_metric": "validation value L2RE",
+  "stage0_segment_width": 1,
+  "target_l2re": 0.26,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (LRA)",
+  "test_points": 8192,
+  "train_points": 16384,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

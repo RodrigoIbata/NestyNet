@@ -1,0 +1,258 @@
+{
+  "baselines": {
+    "adam": {
+      "combined_sha256": "e48b672c6985d1e53c54a4bb796e3b94a8295ac8e96d1573155dd9d77b3b9b4e",
+      "count": 120
+    },
+    "asinh_adam": {
+      "combined_sha256": "f398ccf626c26536be67cb854b8c6ae861b8069c750c8557913a8c42792da255",
+      "count": 3
+    },
+    "asinh_lbfgs": {
+      "combined_sha256": "37574aa34b5125359fc1c67841bb05ff468a2d24aad620e3ad53d4e035f2b098",
+      "count": 3
+    },
+    "lbfgs": {
+      "combined_sha256": "a2eca8d9ca9aa1d622cea2931fced3173038e17255bed68d34535dc214299bf2",
+      "count": 120
+    }
+  },
+  "data": {
+    "archive_sha256": "8c692d6db840df3ba2c3276cfc445dcfd33d6581ac00b926369533df4d1cd3a2",
+    "doi": "10.5281/zenodo.21390410",
+    "noise_level": "0.000"
+  },
+  "environment": {
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "pandas": "2.3.1",
+    "platform": "macOS-26.4-arm64-arm-64bit",
+    "python": "3.10.9",
+    "torch": "2.7.1"
+  },
+  "generated_utc": "2026-08-06T07:34:14.860586+00:00",
+  "metrics": {
+    "adam_vs_nestynet_operator_metrics.csv": {
+      "accepted_equations": 120,
+      "equations": 120,
+      "filename": "adam_vs_nestynet_operator_metrics.csv",
+      "reference_sources": [
+        "reference_dir"
+      ],
+      "rows": 3465,
+      "sha256": "9d133e90137a0a4e3dab7bcc490f3a3d4d5746eafdc0b3a298309e3c3ba37166"
+    },
+    "adam_vs_nestynet_paper_metrics.csv": {
+      "accepted_equations": 120,
+      "equations": 120,
+      "filename": "adam_vs_nestynet_paper_metrics.csv",
+      "reference_sources": [
+        "reference_dir"
+      ],
+      "rows": 4572,
+      "sha256": "a8652bc4790537d05c3d2e139b500fa59cd24722956d7c0b8e46f700288d7b3d"
+    },
+    "derivative_gap_metrics.csv": {
+      "accepted_equations": 120,
+      "equations": 120,
+      "filename": "derivative_gap_metrics.csv",
+      "reference_sources": [],
+      "rows": 360,
+      "sha256": "3f5bece4d8491ed5e59975d00f6a5bd9bfa790b28d3c2efe43e1992e05fa29a3"
+    }
+  },
+  "nestynet_models": {
+    "asinh_equations": [
+      "pb100_Rutherford scattering",
+      "pb108_Gravitational wave ratiated power",
+      "pb119_Klein-Nishina (13_132 Schwarz)"
+    ],
+    "combined_sha256": "ea621b5548b6e83e192565f9d4be19f3ddb48c179dbbc16856d0b539ad6b6a19",
+    "count": 120,
+    "selected_equations": [
+      "pb000_I_6_2a",
+      "pb001_I_6_2",
+      "pb002_I_6_2b",
+      "pb003_I_8_14",
+      "pb004_I_9_18",
+      "pb005_I_10_7",
+      "pb006_I_11_19",
+      "pb007_I_12_1",
+      "pb008_I_12_2",
+      "pb009_I_12_4",
+      "pb010_I_12_5",
+      "pb011_I_12_11",
+      "pb012_I_13_4",
+      "pb013_I_13_12",
+      "pb014_I_14_3",
+      "pb015_I_14_4",
+      "pb016_I_15_3x",
+      "pb017_I_15_3t",
+      "pb018_I_15_1",
+      "pb019_I_16_6",
+      "pb020_I_18_4",
+      "pb021_I_18_12",
+      "pb022_I_18_14",
+      "pb023_I_24_6",
+      "pb024_I_25_13",
+      "pb025_I_26_2",
+      "pb026_I_27_6",
+      "pb027_I_29_4",
+      "pb028_I_29_16",
+      "pb029_I_30_3",
+      "pb030_I_30_5",
+      "pb031_I_32_5",
+      "pb032_I_32_17",
+      "pb033_I_34_8",
+      "pb034_I_34_1",
+      "pb035_I_34_14",
+      "pb036_I_34_27",
+      "pb037_I_37_4",
+      "pb038_I_38_12",
+      "pb039_I_39_1",
+      "pb040_I_39_11",
+      "pb041_I_39_22",
+      "pb042_I_40_1",
+      "pb043_I_41_16",
+      "pb044_I_43_16",
+      "pb045_I_43_31",
+      "pb046_I_43_43",
+      "pb047_I_44_4",
+      "pb048_I_47_23",
+      "pb049_I_48_2",
+      "pb050_I_50_26",
+      "pb051_II_2_42",
+      "pb052_II_3_24",
+      "pb053_II_4_23",
+      "pb054_II_6_11",
+      "pb055_II_6_15a",
+      "pb056_II_6_15b",
+      "pb057_II_8_7",
+      "pb058_II_8_31",
+      "pb059_II_10_9",
+      "pb060_II_11_3",
+      "pb061_II_11_17",
+      "pb062_II_11_20",
+      "pb063_II_11_27",
+      "pb064_II_11_28",
+      "pb065_II_13_17",
+      "pb066_II_13_23",
+      "pb067_II_13_34",
+      "pb068_II_15_4",
+      "pb069_II_15_5",
+      "pb070_II_21_32",
+      "pb071_II_24_17",
+      "pb072_II_27_16",
+      "pb073_II_27_18",
+      "pb074_II_34_2a",
+      "pb075_II_34_2",
+      "pb076_II_34_11",
+      "pb077_II_34_29a",
+      "pb078_II_34_29b",
+      "pb079_II_35_18",
+      "pb080_II_35_21",
+      "pb081_II_36_38",
+      "pb082_II_37_1",
+      "pb083_II_38_3",
+      "pb084_II_38_14",
+      "pb085_III_4_32",
+      "pb086_III_4_33",
+      "pb087_III_7_38",
+      "pb088_III_8_54",
+      "pb089_III_9_52",
+      "pb090_III_10_19",
+      "pb091_III_12_43",
+      "pb092_III_13_18",
+      "pb093_III_14_14",
+      "pb094_III_15_12",
+      "pb095_III_15_14",
+      "pb096_III_15_27",
+      "pb097_III_17_37",
+      "pb098_III_19_51",
+      "pb099_III_21_20",
+      "pb100_Rutherford scattering",
+      "pb101_3_55 Goldstein",
+      "pb102_3_64 Goldstein",
+      "pb103_3_16 Goldstein",
+      "pb104_3_74 Goldstein",
+      "pb105_3_99 Goldstein",
+      "pb106_Friedman Equation",
+      "pb107_Compton Scattering",
+      "pb108_Gravitational wave ratiated power",
+      "pb109_Relativistic aberation",
+      "pb110_N-slit diffraction",
+      "pb111_2_11 Jackson",
+      "pb112_3_45 Jackson",
+      "pb113_4_60' Jackson",
+      "pb114_11_38 Jackson",
+      "pb115_8_56 Goldstein",
+      "pb116_12_80' Goldstein",
+      "pb117_15_2_1 Weinberg",
+      "pb118_15_2_2 Weinberg",
+      "pb119_Klein-Nishina (13_132 Schwarz)"
+    ],
+    "suite_summary": {
+      "bytes": 124777,
+      "filename": "aifeyn_suite_summary.json",
+      "sha256": "7b74ae20b926ce0db192e55eb78de75bbb18200a3bd1cf88dbad900306747026"
+    },
+    "training_configuration": {
+      "asinh_loss_concentration_fraction": 0.01,
+      "asinh_loss_concentration_threshold": 0.5,
+      "asinh_probe_epochs": 300,
+      "awful_threshold": 10.0,
+      "batch_size": 5000,
+      "canonical_init": true,
+      "chisq_tol": 1e-14,
+      "device": "auto",
+      "dynamic_range_threshold": 4.0,
+      "epochs": 10000,
+      "epochs_awful_check": 300,
+      "epochs_min": 1000,
+      "evidence": false,
+      "evidence_decay_end": 900,
+      "evidence_decay_start": 800,
+      "fit_link_mode": "auto",
+      "jobs": 1,
+      "lm_strategy": "direct_solve",
+      "loss_target_stop": false,
+      "model_scale": 0.1,
+      "ndata_train": 15000,
+      "ndata_val": 5000,
+      "num_segments": 20,
+      "seed": 1234,
+      "split_policy": "contiguous",
+      "threads_per_fit": 1,
+      "val_patience": 1000
+    }
+  },
+  "plots": {
+    "adam_vs_nestynet_operator_scatter_2x2.pdf": {
+      "bytes": 149780,
+      "sha256": "d507b8aeeeca703f276a8f3b72db73e14cb8e8597c9f1670c7462c3c9fceb2d8"
+    },
+    "adam_vs_nestynet_scatter_2x2.pdf": {
+      "bytes": 151375,
+      "sha256": "de328b5be9b4830bb3a4d078ff450142e010ee625d5745dfc040c11deb4e2f04"
+    },
+    "derivative_gap_collapse.pdf": {
+      "bytes": 32922,
+      "sha256": "a18854984c2dfcac332b9eea8c4fef361670a74e58d147409513313797490c9d"
+    },
+    "derivative_gap_collapse.png": {
+      "bytes": 209767,
+      "sha256": "32851e22156519990abf9fa3b1b67578218e882ffae0a76e4ad76e8a956732b0"
+    }
+  },
+  "policy": "paper1_self_contained_nestynet_suite",
+  "schema_version": 3,
+  "summary": {
+    "bytes": 5517,
+    "sha256": "96b69b915816c3b20d69f4b78ea26dcafee8867c24813b9f19a723857888d1fa"
+  },
+  "training_source_identity": {
+    "file_count": 167,
+    "scheme": "nestynet-paper1-training-source-sha256-v1",
+    "sha256": "ff99820fbcb84e54108a63ed0ccb5a774f83e0efcae00ed7f5d0d108849d7aa2"
+  }
+}

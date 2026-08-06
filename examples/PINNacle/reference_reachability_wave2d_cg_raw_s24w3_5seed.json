@@ -1,0 +1,55 @@
+{
+  "all_pass": true,
+  "boundary_points": 0,
+  "case_name": "Wave2d-CG",
+  "checkpoint_every": 50,
+  "coordinate_map": "raw",
+  "experiment": "held-out official-reference-table supervised reachability seed aggregate",
+  "initialization": "supervised greedy canonical, orthogonalize=True",
+  "input_hashes": {
+    "reference_reachability_wave2d_cg_raw_s24w3_seed123.json": "f6f650b2582497ea",
+    "reference_reachability_wave2d_cg_raw_s24w3_seed2025.json": "1723dccfde345bc6",
+    "reference_reachability_wave2d_cg_raw_s24w3_seed314.json": "ac09845e474a00be",
+    "reference_reachability_wave2d_cg_raw_s24w3_seed42.json": "ca2060d643a13b4e",
+    "reference_reachability_wave2d_cg_raw_s24w3_seed7.json": "8fd0d26d6d0d7db5"
+  },
+  "lm_epochs": 800,
+  "metrics": {
+    "value_l2re": {
+      "mean": 0.5128030967646112,
+      "range": [
+        0.4759570051784786,
+        0.5456490231182458
+      ],
+      "sample_std": 0.025469660044504638
+    }
+  },
+  "mode": "value",
+  "model_input_dim": 3,
+  "model_scale": 0.1,
+  "not_a_pinn_result": true,
+  "not_an_independent_oracle": true,
+  "official_reference_after_reveal": null,
+  "output_dim": 1,
+  "parameter_count": 360,
+  "pass_count": 5,
+  "r_cap_from_mean": 0.6458477289226842,
+  "seed_count": 5,
+  "seeds": [
+    7,
+    42,
+    123,
+    314,
+    2025
+  ],
+  "segment_width": 3,
+  "segments": 24,
+  "selection_metric": "validation value L2RE",
+  "target_l2re": 0.794,
+  "target_source": "Hao et al., NeurIPS 2024, Table 3 (GAAF)",
+  "test_points": 8192,
+  "train_points": 8192,
+  "validation_points": 4096,
+  "warm_start_source_mode": null,
+  "warm_started": false
+}

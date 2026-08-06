@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb057
+description: AIF equation 057
+variables: x0, x1
+
+formula_sympy:
+3*x0**2/(5*(4*pi*x1*x2))

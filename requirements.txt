@@ -1,0 +1,24 @@
+# NestyNet dependencies.
+# The library itself only needs the runtime packages; the remaining entries
+# are used by the examples, tests, and data-generation scripts.
+# (These mirror the dependencies declared in pyproject.toml.)
+
+# --- runtime ---
+torch>=2.6
+numpy>=2.2
+scipy>=1.15
+pandas>=2.2
+psutil>=7.0
+
+# --- examples / plotting / data generation ---
+matplotlib>=3.5
+seaborn>=0.12
+tqdm>=4.65
+sympy>=1.12
+IPython>=8.0
+
+# --- astronomy data loaders (optional) ---
+astropy>=5
+
+# --- tests ---
+pytest>=7

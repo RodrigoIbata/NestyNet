@@ -1,0 +1,78 @@
+{
+  "case_name": "Burgers2d",
+  "comparison_target_l2re": 0.26,
+  "experiment": "supervised reference-table reachability diagnostics",
+  "not_a_pinn_result": true,
+  "passed": true,
+  "best": {
+    "architecture": "dual segmented G_Model",
+    "coordinate_map": "four spatial harmonics per axis, two time harmonics, raw time",
+    "hidden_dim": 24,
+    "segments_per_stage": 4,
+    "stage0_segment_width": 1,
+    "stage1_segment_width": 6,
+    "parameter_count": 3456,
+    "partition": "deterministic pointwise space-time holdout",
+    "train_points": 16384,
+    "seeds": [7, 42, 123, 314, 2025],
+    "test_l2re_mean": 0.2390174367054877,
+    "test_l2re_sample_std": 0.004360151537463781,
+    "test_l2re_range": [0.2354803822843297, 0.2457535818904855],
+    "pass_count": 5,
+    "channel_l2re_mean": {
+      "u": 0.4365316303488372,
+      "v": 0.154760932425567
+    }
+  },
+  "controls": [
+    {
+      "description": "best single-layer Fourier model with 8,192 training points and pointwise holdout",
+      "test_l2re": 0.308492448
+    },
+    {
+      "description": "raw 24-segment model with spatial/time-axis endpoint holdout",
+      "test_l2re": 0.740201817
+    },
+    {
+      "description": "four-harmonic map with spatial/time-axis endpoint holdout",
+      "test_l2re": 0.934215864
+    },
+    {
+      "description": "four-harmonic map with strict spatial and interior-time holdout",
+      "test_l2re": 0.375573098
+    },
+    {
+      "description": "raw 48-segment model with strict spatial and interior-time holdout",
+      "test_l2re": 0.423696882
+    },
+    {
+      "description": "four-harmonic map with official-IC anchors and strict positive-time spatial holdout",
+      "test_l2re": 0.422256654
+    },
+    {
+      "description": "six-harmonic map with deterministic pointwise space-time holdout",
+      "test_l2re": 0.336892095
+    },
+    {
+      "description": "equal-size raw dual model, hidden width 8, 12 segments, 960 parameters",
+      "test_l2re": 0.465565268
+    },
+    {
+      "description": "larger raw dual model, hidden width 12, 16 segments, 1,856 parameters",
+      "test_l2re": 0.484241036
+    },
+    {
+      "description": "compact-periodic dual model, 2,256 parameters",
+      "test_l2re": 0.409907521
+    },
+    {
+      "description": "full-Fourier dual model with 16 outer ridge units and 8,192 training points",
+      "test_l2re": 0.320409473
+    },
+    {
+      "description": "full-Fourier dual model with 24 outer ridge units and 8,192 training points",
+      "train_l2re": 0.202520845,
+      "test_l2re": 0.316348143
+    }
+  ]
+}

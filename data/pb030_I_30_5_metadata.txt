@@ -1,0 +1,7 @@
+# AI Feynman equation metadata
+equation_id: pb030
+description: AIF equation 030
+variables: x0, x1, x2
+
+formula_sympy:
+arcsin(x0/((x1*x2)))

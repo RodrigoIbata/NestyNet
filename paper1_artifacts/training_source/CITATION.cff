@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use NestyNet, please cite the accompanying NestyNet I manuscript and
+  the software repository.
+title: NestyNet
+type: software
+version: 0.2.0
+license: MPL-2.0
+repository-code: https://github.com/RodrigoIbata/NestyNet
+authors:
+  - family-names: Ibata
+    given-names: Rodrigo
+    orcid: https://orcid.org/0000-0002-3292-9709
+  - family-names: Tenachi
+    given-names: Wassim
+    orcid: https://orcid.org/0000-0001-8392-3836
+  - family-names: Diakogiannis
+    given-names: Foivos
+    orcid: https://orcid.org/0000-0002-8788-8174
+  - family-names: Ibata
+    given-names: Neil
+    orcid: https://orcid.org/0000-0003-1559-1053
+  - family-names: Shankar
+    given-names: Anirudh
+    orcid: https://orcid.org/0009-0008-7455-1880
+preferred-citation:
+  type: article
+  title: >-
+    NestyNet. I. Physics Functions Are Hard to Fit with Neural Networks: A
+    Framework for Accurate Surrogates and Analytic Derivatives
+  year: 2026
+  authors:
+    - family-names: Ibata
+      given-names: Rodrigo
+      orcid: https://orcid.org/0000-0002-3292-9709
+    - family-names: Tenachi
+      given-names: Wassim
+      orcid: https://orcid.org/0000-0001-8392-3836
+    - family-names: Diakogiannis
+      given-names: Foivos
+      orcid: https://orcid.org/0000-0002-8788-8174
+    - family-names: Ibata
+      given-names: Neil
+      orcid: https://orcid.org/0000-0003-1559-1053
+    - family-names: Shankar
+      given-names: Anirudh
+      orcid: https://orcid.org/0009-0008-7455-1880
